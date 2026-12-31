@@ -1,6 +1,7 @@
 // CRA: REACT_APP_WS_URL  |  Vite: import.meta.env.VITE_WS_URL
 // const WS_URL = "ws://127.0.0.1:8090";
-const WS_URL = "ws://localhost:8090";
+// const WS_URL = "ws://localhost:8090";
+const WS_URL = "ws://hospital-backend-uat.onrender.com";
 // Login ke baad jis key me access token save hota hai wahi likho
 const TOKEN_KEY = "access_token";
 
@@ -32,7 +33,7 @@ export function connectChat() {
   manualClose = false;
   clearTimeout(reconnectTimer);
 
-  const socket = new WebSocket("ws://localhost:8090");
+  const socket = new WebSocket("ws://hospital-backend-uat.onrender.com");
   ws = socket;
 
   socket.onopen = () => {
